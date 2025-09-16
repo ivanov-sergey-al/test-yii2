@@ -1,0 +1,12 @@
+{
+    "private": true,
+    "scripts": {
+        "dev": "npx mix",
+        "watch": "npx mix watch"
+    },
+    "dependencies": {
+        "vue": "^3.5.21",
+        "laravel-mix": "^6.0.49",
+        "vue-loader": "^17.4.2"
+    }
+}
